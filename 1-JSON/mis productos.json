@@ -1,0 +1,122 @@
+[
+  {
+    "nombre": "Tiritas",
+    "descripcion": "Protegen las heridas pequeñas",
+    "precio": 2.50,
+    "categoria": "Primeros auxilios"
+  },
+  {
+    "nombre": "Termómetro",
+    "descripcion": "Mide la temperatura del cuerpo",
+    "precio": 7.95,
+    "categoria": "Aparatos de medición"
+  },
+  {
+    "nombre": "Gasas estériles",
+    "descripcion": "Sirven para limpiar y cubrir heridas",
+    "precio": 3.20,
+    "categoria": "Primeros auxilios"
+  },
+  {
+    "nombre": "Venda elástica",
+    "descripcion": "Ayuda a sujetar una zona del cuerpo",
+    "precio": 2.95,
+    "categoria": "Primeros auxilios"
+  },
+  {
+    "nombre": "Esparadrapo",
+    "descripcion": "Fija las gasas y los vendajes",
+    "precio": 1.80,
+    "categoria": "Primeros auxilios"
+  },
+  {
+    "nombre": "Suero fisiológico",
+    "descripcion": "Solución para la limpieza de ojos, nariz y heridas",
+    "precio": 4.10,
+    "categoria": "Higiene"
+  },
+  {
+    "nombre": "Gel hidroalcohólico",
+    "descripcion": "Desinfecta las manos sin necesidad de agua",
+    "precio": 2.75,
+    "categoria": "Higiene"
+  },
+  {
+    "nombre": "Mascarillas quirúrgicas",
+    "descripcion": "Paquete para cubrir la nariz y la boca",
+    "precio": 4.50,
+    "categoria": "Protección"
+  },
+  {
+    "nombre": "Guantes de nitrilo",
+    "descripcion": "Protegen las manos durante las curas",
+    "precio": 6.90,
+    "categoria": "Protección"
+  },
+  {
+    "nombre": "Tensiómetro digital",
+    "descripcion": "Mide la presión arterial",
+    "precio": 29.95,
+    "categoria": "Aparatos de medición"
+  },
+  {
+    "nombre": "Pulsioxímetro",
+    "descripcion": "Mide el oxígeno en sangre y el pulso",
+    "precio": 18.50,
+    "categoria": "Aparatos de medición"
+  },
+  {
+    "nombre": "Báscula digital",
+    "descripcion": "Muestra el peso corporal en una pantalla",
+    "precio": 15.99,
+    "categoria": "Aparatos de medición"
+  },
+  {
+    "nombre": "Protector solar",
+    "descripcion": "Ayuda a proteger la piel de los rayos del sol",
+    "precio": 11.90,
+    "categoria": "Cuidado de la piel"
+  },
+  {
+    "nombre": "Crema hidratante",
+    "descripcion": "Mantiene la piel suave e hidratada",
+    "precio": 6.40,
+    "categoria": "Cuidado de la piel"
+  },
+  {
+    "nombre": "Bálsamo labial",
+    "descripcion": "Cuida los labios secos",
+    "precio": 2.30,
+    "categoria": "Cuidado de la piel"
+  },
+  {
+    "nombre": "Cepillo de dientes",
+    "descripcion": "Elimina los restos de comida de los dientes",
+    "precio": 2.99,
+    "categoria": "Higiene bucal"
+  },
+  {
+    "nombre": "Pasta dental",
+    "descripcion": "Limpia los dientes y ayuda a prevenir las caries",
+    "precio": 2.45,
+    "categoria": "Higiene bucal"
+  },
+  {
+    "nombre": "Hilo dental",
+    "descripcion": "Limpia el espacio entre los dientes",
+    "precio": 2.10,
+    "categoria": "Higiene bucal"
+  },
+  {
+    "nombre": "Bolsa de frío y calor",
+    "descripcion": "Bolsa reutilizable para aplicar frío o calor",
+    "precio": 5.75,
+    "categoria": "Bienestar"
+  },
+  {
+    "nombre": "Pastillero semanal",
+    "descripcion": "Organiza las pastillas por días de la semana",
+    "precio": 3.60,
+    "categoria": "Bienestar"
+  }
+]
